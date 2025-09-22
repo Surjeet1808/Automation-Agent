@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "dgSpecHash": "RN7OOMCW4BI=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\acer\\Desktop\\Study material\\projects\\Automation Development\\Search-Automation-.NET-and-C-\\Mywindowsformapp\\MyWindowsFormsApp.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\acer\\.nuget\\packages\\microsoft.codeanalysis.analyzers\\3.11.0\\microsoft.codeanalysis.analyzers.3.11.0.nupkg.sha512",
+    "C:\\Users\\acer\\.nuget\\packages\\microsoft.codeanalysis.common\\4.13.0\\microsoft.codeanalysis.common.4.13.0.nupkg.sha512",
+    "C:\\Users\\acer\\.nuget\\packages\\microsoft.codeanalysis.csharp\\4.13.0\\microsoft.codeanalysis.csharp.4.13.0.nupkg.sha512",
+    "C:\\Users\\acer\\.nuget\\packages\\microsoft.codeanalysis.csharp.scripting\\4.13.0\\microsoft.codeanalysis.csharp.scripting.4.13.0.nupkg.sha512",
+    "C:\\Users\\acer\\.nuget\\packages\\microsoft.codeanalysis.scripting.common\\4.13.0\\microsoft.codeanalysis.scripting.common.4.13.0.nupkg.sha512",
+    "C:\\Users\\acer\\.nuget\\packages\\microsoft.csharp\\4.7.0\\microsoft.csharp.4.7.0.nupkg.sha512",
+    "C:\\Users\\acer\\.nuget\\packages\\system.collections.immutable\\8.0.0\\system.collections.immutable.8.0.0.nupkg.sha512",
+    "C:\\Users\\acer\\.nuget\\packages\\system.reflection.metadata\\8.0.0\\system.reflection.metadata.8.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
